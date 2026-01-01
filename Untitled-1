@@ -1,0 +1,4 @@
+//aws CLI commands
+1.aws ec2 run instances
+2.aws ec2 describe-availability zones
+f
